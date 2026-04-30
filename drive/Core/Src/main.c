@@ -203,19 +203,10 @@ int main(void)
 	               	    	  __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_1, 0);
 	               	    	  __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_2, 0);
 	               	      }
-
-	                      //reverse
-	                      //else if (reverseSpeed > 0 && motorSpeed == 0)
-	                      //{
-	                      //HAL_GPIO_WritePin(GPIOB, GPIO_PIN_13, GPIO_PIN_RESET);
-	                      //__HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_1, reverseSpeed);
-	                      //__HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_2, reverseSpeed);
-	                      //}
 	                  }
 	              }
 	          }
 	      }
-	  //HAL_UART_Receive_IT(&huart6, rx_data, 1);
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
@@ -459,25 +450,6 @@ static void MX_GPIO_Init(void)
 }
 
 /* USER CODE BEGIN 4 */
-
-/*
-void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart) {
-    if (huart->Instance == USART6) {
-    	//HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
-        // Interpret the signal!
-        if (rx_data[0] == 'F') {      // If ESP sends 'F' for Forward
-            HAL_GPIO_WritePin(GPIOC, GPIO_PIN_7, GPIO_PIN_SET);
-            HAL_GPIO_WritePin(GPIOB, GPIO_PIN_6, GPIO_PIN_RESET);
-            // Set Speed (assuming Period/ARR is 999)
-            HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
-            __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_1, 100);
-        }
-
-        // IMPORTANT: Re-enable the interrupt for the next byte
-        HAL_UART_Receive_IT(&huart6, rx_data, 1);
-    }
-}
-*/
 
 /* USER CODE END 4 */
 
